@@ -31,7 +31,7 @@ VS Code: open the folder (File → Open Folder), then open the built-in terminal
     git branch -M main
 
     git config user.name "Ashley Sams"
-    git config user.email "ashleysams90@gmail.com"
+    git config user.email "############"
     git branch -M main
     git status
 
